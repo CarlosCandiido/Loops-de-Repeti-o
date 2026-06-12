@@ -57,14 +57,42 @@
 //     senha = prompt ("Digite a senha correta")
 // }
 
-let i = 0
+// let i = 0
 
-while (i < 10) {
-    console.log (`i é igual a ${i}`)
-    i++
+// while (i < 10) {
+//     console.log (`i é igual a ${i}`)
+//     i++
+// }
+
+// for(; i<20;) {
+//     console.log (`O i do for é igual a ${i}`)
+//     i++
+// }
+
+let precoProd = Number(prompt ("Digite o valor"))
+let cor = prompt("Digite a cor da etiqueta").toLowerCase()
+const coresVálidas = ["verde","amarelo","azul","vermelho"]
+
+while (!coresVálidas.includes(cor)) {  
+    cor = prompt ("Digite uma cor válida").toLowerCase()
 }
 
-for(; i<20;) {
-    console.log (`O i do for é igual a ${i}`)
-    i++
+switch (cor) {
+    case "verde":{
+        const ValorFinal = precoProd * 0.9;
+        console.log(`Seu desconto é de 10% e o valor ficou ${ValorFinal}`)
+        break;}
+    case "amarelo":{
+        const ValorFinal = precoProd * 0.8
+        console.log(`Seu desconto é de 20% e o valor ficou ${ValorFinal}`)
+        break;}
+    case "azul":{
+        const ValorFinal = precoProd * 0.7
+        console.log(`Seu desconto é de 30% e o valor ficou ${ValorFinal}`)
+        break;}
+    case "vermelho":{
+        const ValorFinal = precoProd * 0.6
+        console.log(`Seu desconto é de 40% e o valor ficou ${ValorFinal}`)
+        break;}
 }
+
